@@ -1,0 +1,46 @@
+{
+  "packets": 102,
+  "decoding": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 1024,
+    "seeds": [
+      0
+    ]
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "decided": 95,
+      "abstained": 7,
+      "abstain_rate": 0.06862745098039216,
+      "agreement_on_decided": 0.968421052631579,
+      "wrong_deliveries": 3,
+      "gold_signals_hit": [
+        "0001104659-26-112496",
+        "0001199039-26-000016"
+      ],
+      "fact_gate_histogram": {
+        "clustered": 5,
+        "codes": 52,
+        "disc_shares": 46,
+        "unparseable": 1
+      }
+    }
+  ],
+  "pooled_decided": 95,
+  "pooled_abstained": 7,
+  "pooled_abstain_rate": 0.06862745098039216,
+  "pooled_agreement_on_decided": 0.968421052631579,
+  "pooled_wrong_deliveries": 3,
+  "gold_signals_hit": [
+    "0001104659-26-112496",
+    "0001199039-26-000016"
+  ],
+  "fact_gate_histogram": {
+    "clustered": 5,
+    "codes": 52,
+    "disc_shares": 46,
+    "unparseable": 1
+  }
+}
