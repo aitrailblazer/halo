@@ -54,7 +54,7 @@ finetune:
   generated_with: []
   eval_command: "bash decider/run_eval.sh"
   eval_data: "AITrailblazer/decider-eval-102"
-  post: ""
+  post: "https://x.com/AITrailblazerQ/status/2129127300927291487"
 
 partner:
   used: ""
@@ -64,7 +64,7 @@ partner:
 final_review: false
 trajectories: []
 builds_on: []
-writeup: ""
+writeup: "https://huggingface.co/spaces/AITrailblazer/decider-form4-writeup"
 artifacts:
   - "decider/results/results-base.json"
   - "decider/results/results-run5.json"
