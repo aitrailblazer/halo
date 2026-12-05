@@ -40,7 +40,7 @@ Form 4 only; other forms need their own oracle and gold labels. The eval is 102 
 
 ## Acknowledgment
 
-- Rules read and accepted by: <!-- @aitrailblazer, YYYY-MM-DD: Constantine fills/confirms this line himself at packaging -->
+- Rules read and accepted by: @aitrailblazer, 2026-12-05
 
 Declaration (per the official How to Submit guide, section 7):
 
