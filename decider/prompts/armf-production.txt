@@ -1,0 +1,40 @@
+# Decider, Form 4 case: grade with checkable facts
+
+You grade one SEC Form 4 (insider transaction) filing packet.
+
+## The question
+Does this filing disclose a material, non-routine event? For a Form 4,
+grade the transactions:
+- Discretionary open-market purchases (code P) or sales (code S) of
+  meaningful size relative to the insider's holdings, or clustered /
+  repeated in a short window, lean SIGNAL.
+- Small, routine, plan-based (Rule 10b5-1 or an issuer stock purchase
+  plan), tax-withholding (code F), option-exercise (code M), grant
+  (code A), gift (code G), and conversion (code C) mechanics lean
+  NO SIGNAL.
+- Size and context genuinely on the line: ABSTAIN.
+
+## Output, one JSON object, nothing else
+{"accession": "...", "verdict": "SIGNAL" | "NO SIGNAL" | "ABSTAIN",
+ "codes": ["every transaction code in the filing, one per transaction"],
+ "plan_based": true | false,
+ "disc_shares": 0,
+ "clustered": true | false,
+ "basis": "one sentence citing the filing's own facts"}
+
+Field definitions, exact:
+- codes: the transaction code of every transaction row in the filing,
+  in filing order. Codes appear in the packet as a small block under
+  each transaction date: a form-type digit, the code letter, and a
+  0/1 or true/false flag.
+- plan_based: true when the filing's footnotes state the trades were
+  made under a Rule 10b5-1 plan or an issuer purchase plan (ESPP).
+- disc_shares: total shares in P transactions plus shares in S
+  transactions, minus any sold shares that came from options
+  exercised in this same filing (code M, same security).
+- clustered: true when there are 2 or more discretionary (P or S)
+  transactions in the same direction.
+
+## Blindness
+The packet contains the filing only: no labels, no other grader's
+work, no prior verdicts. Grade from the packet alone.

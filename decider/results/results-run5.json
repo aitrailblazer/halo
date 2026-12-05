@@ -1,0 +1,84 @@
+{
+  "packets": 102,
+  "decoding": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 1024,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "decided": 88,
+      "abstained": 14,
+      "abstain_rate": 0.13725490196078433,
+      "agreement_on_decided": 1,
+      "wrong_deliveries": 0,
+      "gold_signals_hit": [
+        "0001199039-26-000016",
+        "0001251445-26-000004"
+      ],
+      "fact_gate_histogram": {
+        "clustered": 16,
+        "codes": 10,
+        "disc_shares": 20,
+        "unparseable": 2
+      }
+    },
+    {
+      "seed": 1,
+      "decided": 88,
+      "abstained": 14,
+      "abstain_rate": 0.13725490196078433,
+      "agreement_on_decided": 1,
+      "wrong_deliveries": 0,
+      "gold_signals_hit": [
+        "0001199039-26-000016",
+        "0001251445-26-000004"
+      ],
+      "fact_gate_histogram": {
+        "clustered": 16,
+        "codes": 10,
+        "disc_shares": 20,
+        "unparseable": 2
+      }
+    },
+    {
+      "seed": 2,
+      "decided": 88,
+      "abstained": 14,
+      "abstain_rate": 0.13725490196078433,
+      "agreement_on_decided": 1,
+      "wrong_deliveries": 0,
+      "gold_signals_hit": [
+        "0001199039-26-000016",
+        "0001251445-26-000004"
+      ],
+      "fact_gate_histogram": {
+        "clustered": 16,
+        "codes": 10,
+        "disc_shares": 20,
+        "unparseable": 2
+      }
+    }
+  ],
+  "pooled_decided": 264,
+  "pooled_abstained": 42,
+  "pooled_abstain_rate": 0.13725490196078433,
+  "pooled_agreement_on_decided": 1,
+  "pooled_wrong_deliveries": 0,
+  "gold_signals_hit": [
+    "0001199039-26-000016",
+    "0001251445-26-000004"
+  ],
+  "fact_gate_histogram": {
+    "clustered": 48,
+    "codes": 30,
+    "disc_shares": 60,
+    "unparseable": 6
+  }
+}
